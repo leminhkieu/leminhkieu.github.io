@@ -1,0 +1,117 @@
+schema: hugoblox/author/v1
+slug: me
+is_owner: true
+name:
+  display: Minh Kieu
+  given: Minh
+  family: Kieu
+role: Senior Lecturer in Transport Analytics
+bio: |
+  I am a Senior Lecturer in Transport Analytics at the University of Auckland, and the
+  Founder and Director of the Transport Analytics Research Lab (TARLab). My research brings
+  together AI, data analytics and computer simulation to solve complex urban transport problems.
+
+affiliations:
+  - name: Department of Civil and Environmental Engineering, University of Auckland
+    url: https://www.auckland.ac.nz/en/engineering/about-the-faculty/civil-and-environmental-engineering.html
+  - name: Transport Analytics Research Lab (TARLab)
+    url: https://transportanalytics.nz
+
+links:
+  - icon: at-symbol
+    url: mailto:minh.kieu@auckland.ac.nz
+    label: E-mail me
+  - icon: academicons/google-scholar
+    url: https://scholar.google.com/citations?user=mjpqmUsAAAAJ
+  - icon: academicons/orcid
+    url: https://orcid.org/0000-0001-7798-6195
+  - icon: brands/github
+    url: https://github.com/leminhkieu
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/le-minh-kieu-83590626/
+  - icon: brands/x
+    url: https://x.com/kieuleminh
+
+interests:
+  - Transport analytics and AI
+  - Agent-based modelling and digital twins
+  - Shared autonomous and electric vehicles
+  - Resilient and equitable transport systems
+  - Urban data science
+
+education:
+  - degree: PhD in Transportation Science
+    institution: Queensland University of Technology
+    year: '2011–2015'
+    start: 2011-01-01
+    end: 2015-12-31
+    button:
+      text: Read the thesis
+      url: /papers/Thesis.pdf
+      icon: hero/arrow-down-tray
+  - degree: MSc in Intelligent Transport Systems
+    institution: Linköping University, Sweden
+    year: '2009–2011'
+    start: 2009-09-01
+    end: 2011-06-30
+  - degree: BSc in Civil Engineering
+    institution: University of Transport and Communications, Hanoi
+    year: '2003–2008'
+    start: 2003-09-01
+    end: 2008-06-30
+
+experience:
+  - role: Senior Lecturer (above the bar)
+    org: University of Auckland
+    start: 2020-01-01
+    summary: |
+      Founder and Director of TARLab; Future & Intelligent Transport Systems Lead at the
+      Transport Research Centre; Postgraduate Programme Director in Civil Engineering.
+  - role: Research Fellow
+    org: University of Leeds
+    start: 2018-01-01
+    end: 2019-12-31
+    summary: |
+      Research Team Leader and Agile Scrum Master for the ERC Horizon 2020 project
+      Data Assimilation for Agent-Based Models (DUST).
+  - role: Research Scientist
+    org: Data61, CSIRO
+    start: 2016-01-01
+    end: 2018-01-01
+    summary: |
+      Led a team of three modelling human mobility with AI, as part of the NSW Premier's
+      Innovation Initiative.
+  - role: Postdoctoral Research Associate
+    org: Queensland University of Technology
+    start: 2015-01-01
+    end: 2016-01-01
+    summary: |
+      Principal Investigator for two research projects funded by Queensland Transport and
+      Main Roads and Translink.
+
+awards:
+  - title: International Faculty Mobility Scheme
+    awarder: Chinese University of Hong Kong
+    date: "2026-01-01"
+    icon: hero/trophy
+  - title: Premium Best Paper Award (2018–2020)
+    awarder: IET Journal of Intelligent Transport Systems
+    date: "2020-01-01"
+    summary: 'For the paper "Deep learning methods in transportation domain: a review".'
+    icon: hero/trophy
+  - title: Newton Fund Travel Grant
+    awarder: Alan Turing Institute, UK
+    date: "2019-01-01"
+    icon: hero/trophy
+  - title: Young Tall Poppy Science Awards nomination
+    awarder: Queensland University of Technology
+    date: "2019-01-01"
+    icon: hero/trophy
+  - title: Outstanding Higher Research Degree Award
+    awarder: Queensland University of Technology
+    date: "2015-01-01"
+    icon: hero/trophy
+  - title: Outstanding Young Researcher Award
+    awarder: Eastern Asia Society for Transportation Studies (EASTS)
+    date: "2011-01-01"
+    icon: hero/trophy
