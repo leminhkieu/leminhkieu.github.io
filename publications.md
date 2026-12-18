@@ -87,7 +87,7 @@ Wang, Y.; **Kieu, M.**; Li, J.; Ranjitkar, P.; Wang, T.; Ge, Y.E. (2026) "A Two-
 
 Zhang, Z.; **Kieu, M.**; Wang, Y.; Ranjitkar, P.; Vu, H.L. (2026) "A Mixed Platoon Guided Control Model for Efficient and Safer Merging in Mixed Traffic With Low Penetration of Autonomous Vehicles", _IEEE Transactions on Vehicular Technology_.
 
-Zhou, M.; Yan, Y.; Wang, T.; **Kieu, M.**; Yuan, H.; Zhang, C. (2026) "Exploring the heterogeneous relationship between abnormal driving events and freeways crash risk: A two stage analysis framework integrating causal inference and random …", _Accident Analysis & Prevention_, 233, 108557.
+Zhou, M.; Yan, Y.; Wang, T.; **Kieu, M.**; Yuan, H.; Zhang, C. (2026) "Exploring the heterogeneous relationship between abnormal driving events and freeways crash risk: A two stage analysis framework integrating causal inference and random parameters logit", _Accident Analysis & Prevention_, 233, 108557.
 
 Song, X.; Wang, F.; Li, W.; Xu, R.; **Kieu, M.**; Yin, J. (2026) "Predicting Destination Station in Real Time Based on Public Transit Passenger Profiling", _Transportation Research Record_, 03611981261491299.
 
