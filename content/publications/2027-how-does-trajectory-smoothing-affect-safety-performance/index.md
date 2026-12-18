@@ -15,5 +15,9 @@ publication:
   name: 'Transportation Research Part B: Methodological'
   volume: '216'
   pages: '103643'
+links:
+- type: source
+  url: https://www.sciencedirect.com/science/article/abs/pii/S0191261526002547
+  name: Journal
 featured: false
 ---

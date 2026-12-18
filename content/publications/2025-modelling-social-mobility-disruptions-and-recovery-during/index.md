@@ -11,5 +11,9 @@ publication_types:
 publication:
   name: International Journal of Disaster Risk Reduction
   pages: '105812'
+links:
+- type: source
+  url: https://www.sciencedirect.com/science/article/pii/S2212420925006363
+  name: Journal
 featured: true
 ---

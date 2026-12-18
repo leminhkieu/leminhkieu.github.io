@@ -15,7 +15,7 @@ main:
   - name: Teaching
     url: teaching/
     weight: 50
-  - name: Blog
+  - name: News
     url: blog/
     weight: 60
   - name: CV
