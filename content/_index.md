@@ -9,12 +9,13 @@ sections:
     content:
       username: me
       text: ''
+      current_projects: true  # show current research projects instead of education (site override)
       button:
         text: Download CV
         url: /cv.pdf
       headings:
         about: ''
-        education: ''
+        education: 'Current research'
         interests: ''
     design:
       background:

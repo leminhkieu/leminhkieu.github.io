@@ -417,6 +417,16 @@
 
         {{/* Education Section */}}
         {{ $education_raw := $profile.education }}
+        {{/* Site override: with content.current_projects: true, show current research projects
+             (pages in content/projects/ tagged "Current", in weight order) in place of education. */}}
+        {{ if index $content "current_projects" }}
+          {{ $education_raw = slice }}
+          {{ range (where (site.RegularPages.ByWeight) "Section" "projects") }}
+            {{ if in (.Params.tags | default slice) "Current" }}
+              {{ $education_raw = $education_raw | append (dict "degree" .Title "year" (.Params.years | default "") "institution" (.Params.funder | default "") "url" .RelPermalink "icon" "beaker") }}
+            {{ end }}
+          {{ end }}
+        {{ end }}
         {{ $education := slice }}
         {{ if reflect.IsSlice $education_raw }}
           {{ $education = $education_raw }}
@@ -468,7 +478,7 @@
                 <div class="flex-1 flex-grow">
                   {{ if $degree }}
                   <p class="text-xl font-bold text-gray-900 dark:text-white group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors">
-                    {{ $degree }}
+                    {{ with index . "url" }}<a href="{{ . }}">{{ $degree }}</a>{{ else }}{{ $degree }}{{ end }}
                   </p>
                   {{ end }}
                   {{ if $year }}
