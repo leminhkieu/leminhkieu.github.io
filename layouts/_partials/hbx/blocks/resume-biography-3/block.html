@@ -82,11 +82,63 @@
   {{ end }}
 {{ end }}
 
-<div class="resume-biography py-8 px-4 sm:py-12 md:py-16 lg:py-24 xl:py-32 relative overflow-hidden">
+{{/* Site override: full-width landing hero (design.landing). Photo on the left fading into a sky-coloured background,
+     name, summary, CV button and links on the right. The rest of the block (current research, interests, ...) follows below. */}}
+{{ $landing := index $design "landing" }}
+{{ if not (reflect.IsMap $landing) }}{{ $landing = false }}{{ end }}
+{{ if $landing }}
+  {{ $hero_img := "" }}
+  {{ with index $landing "image" }}{{ with resources.Get (printf "media/%s" .) }}{{ $hero_img = .Resize "1400x webp q82" }}{{ end }}{{ end }}
+  {{ $hero_bio := "" }}
+  {{ with index $content "text" }}{{ $hero_bio = printf "%v" . | emojify | $page.RenderString }}{{ end }}
+  {{ if not $hero_bio }}{{ with $profile.bio }}{{ $hero_bio = printf "%v" . | emojify | $page.RenderString }}{{ end }}{{ end }}
+<div class="landing-hero">
+  {{ with $hero_img }}
+  <div class="landing-hero__photo" role="img" aria-label="{{ $profile.title }}" style="background-image: url('{{ .RelPermalink }}');"></div>
+  {{ end }}
+  <div class="landing-hero__inner">
+    <div class="landing-hero__text">
+      <h1 class="landing-hero__name">{{ $profile.title | default "Minh Kieu" }}</h1>
+      {{ with $profile.role }}<p class="landing-hero__role">{{ . | markdownify }}</p>{{ end }}
+      <div class="landing-hero__bio prose prose-lg">{{ $hero_bio }}</div>
+      {{ $btn := index $content "button" }}
+      {{ if and $btn (reflect.IsMap $btn) (index $btn "url") }}
+      <a href="{{ index $btn "url" | relLangURL }}" target="_blank" rel="noopener"
+         class="inline-flex items-center mt-8 px-8 py-4 bg-gradient-to-r from-primary-600 to-secondary-600 hover:from-primary-700 hover:to-secondary-700 text-white font-bold text-lg rounded-xl shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300">
+        {{ partial "functions/get_icon" (dict "name" "document-arrow-down" "attributes" "class='w-5 h-5 mr-3'") }}
+        {{ index $btn "text" | default "Download CV" }}
+      </a>
+      {{ end }}
+      {{ $hl := $profile.links }}
+      {{ if reflect.IsSlice $hl }}
+      <div class="flex flex-wrap gap-3 mt-8">
+        {{ range $hl }}
+          {{ if reflect.IsMap . }}
+            {{ $u := index . "url" | default (index . "link") | default "" }}
+            {{ $ic := index . "icon" | default "hero/link" }}
+            {{ $lb := index . "label" | default "" }}
+            {{ if $u }}
+            {{ $ext := in (slice "http" "https") (urls.Parse $u).Scheme }}
+            <a href="{{ $u | safeURL }}" {{ if $ext }}target="_blank" rel="noopener"{{ end }} aria-label="{{ $lb | default $ic }}" {{ with $lb }}title="{{ . }}"{{ end }}
+               class="w-11 h-11 flex items-center justify-center rounded-full bg-white/85 text-gray-700 shadow-md hover:shadow-xl hover:scale-110 transition-all duration-300">
+              {{ partial "functions/get_icon" (dict "name" $ic "attributes" "class=\"w-5 h-5\"") }}
+            </a>
+            {{ end }}
+          {{ end }}
+        {{ end }}
+      </div>
+      {{ end }}
+    </div>
+  </div>
+</div>
+{{ end }}
+
+<div class="resume-biography {{ if $landing }}pt-4 pb-8 px-4 sm:pt-8 md:pt-12{{ else }}py-8 px-4 sm:py-12 md:py-16 lg:py-24 xl:py-32{{ end }} relative overflow-hidden">
   {{/* Add subtle top gradient for navbar transition */}}
   <div class="max-w-7xl mx-auto">
     <div class="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8 items-start">
       
+      {{ if not $landing }}
       {{/* Left Column: Flexible span */}}
       <div class="md:col-span-4 flex flex-col items-center text-center space-y-6 md:space-y-8">
         
@@ -346,9 +398,11 @@
         {{ end }}
       </div>
 
+      {{ end }}
       {{/* Right Column: Flexible span */}}
-      <div class="md:col-span-8">
+      <div class="{{ if $landing }}md:col-span-12{{ else }}md:col-span-8{{ end }}">
         
+        {{ if not $landing }}
         {{/* Bio Section */}}
         {{ $bio_content := "" }}
         {{ $bio_override_raw := index $content "text" }}
@@ -414,6 +468,8 @@
             </div>
           {{ end }}
         {{ end }}
+
+        {{ end }}{{/* end: not landing (bio + CV button are in the hero) */}}
 
         {{/* Education Section */}}
         {{ $education_raw := $profile.education }}

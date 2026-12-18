@@ -39,6 +39,10 @@ sections:
         education: 'Current research'
         interests: ''
     design:
+      landing:  # full-width hero with the sky photo (site override)
+        image: minh-background.png
+      spacing:
+        padding: [0, 0, 0, 0]
       background:
         gradient_mesh:
           enable: false  # the whole site has one tint instead (assets/css/custom.css)
