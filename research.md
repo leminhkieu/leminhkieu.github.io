@@ -41,6 +41,30 @@ For papers, see my <a href="{{ site.baseurl }}/publications.html">publications</
     <div class="6u">
         <ul class="style">
             <li>
+                <span style="background-color: #009900;" class="fa fa-user"></span>
+                <h3>Equitable AI Routing</h3>
+                An Equitable AI Routing Method for On-demand Transport
+            </li>
+            <li style="font-size: small; line-height: 20px;"><em>Principal Investigator · Research Development Fund · 2027</em><br/>
+            Makes vehicle routing in on-demand transport more equitable.</li>
+            <li>&nbsp;</li>
+        </ul>
+    </div>
+    <div class="6u">
+        <ul class="style">
+            <li>
+                <span style="background-color: #009900;" class="fa fa-user"></span>
+                <h3>Equitable SAV Fleets</h3>
+                Equitable Routing and Dispatching for Shared Autonomous Vehicles
+            </li>
+            <li style="font-size: small; line-height: 20px;"><em>Principal Investigator · KU Leuven Global Seed Fund 2027 · 2027–2028</em><br/>
+            Develops equitable routing and dispatching for shared autonomous vehicle fleets, with equity defined by the communities the fleets serve and built into the algorithms that run them.</li>
+            <li>&nbsp;</li>
+        </ul>
+    </div>
+    <div class="6u">
+        <ul class="style">
+            <li>
                 <span style="background-color: #6ca0e8;" class="fa fa-book"></span>
                 <h3>Engines of Change</h3>
                 Evaluating the Environmental and Socioeconomic Impacts of Hanoi&#x27;s Gasoline Motorbike Restrictions
