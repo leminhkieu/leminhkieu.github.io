@@ -20,7 +20,7 @@ sections:
     design:
       background:
         gradient_mesh:
-          enable: true
+          enable: false  # the whole site has one tint instead (assets/css/custom.css)
       name:
         size: md
       avatar:
