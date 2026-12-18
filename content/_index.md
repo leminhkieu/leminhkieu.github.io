@@ -23,8 +23,8 @@ sections:
       name:
         size: md
       avatar:
-        size: medium
-        shape: circle
+        size: large
+        shape: portrait  # whole photo, uncropped (site override)
 
   - block: markdown
     content:
