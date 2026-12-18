@@ -1,4 +1,4 @@
-# Nick Malleson website README
+# Minh Kieu website README
 
 Website based on template: _Horizons_ by TEMPLATED
 
