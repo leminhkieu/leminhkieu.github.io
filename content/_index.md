@@ -9,6 +9,19 @@ sections:
     content:
       username: me
       text: ''
+      phd:
+        title: 'PhD opportunities'
+        text: 'I am looking for motivated PhD students to work with me on the projects below. If you are interested, please email me with your CV and academic transcripts.'
+        projects:
+          - title: 'Shared autonomous vehicle systems'
+            summary: 'Optimising the operation of shared autonomous vehicles (SAVs), especially electric SAVs.'
+          - title: 'Transport resilience in New Zealand'
+            summary: 'Assessing and improving transport resilience, including the use of big data such as mobile phone data for smart infrastructure recovery.'
+        email: minh.kieu@auckland.ac.nz
+      collaboration:
+        title: 'Industry collaboration'
+        text: 'I am also open to research collaboration and consultancy opportunities with industry. Please get in touch by email.'
+        email: minh.kieu@auckland.ac.nz
       current_projects: true  # show current research projects instead of education (site override)
       button:
         text: Download CV
