@@ -9,11 +9,14 @@ sections:
     content:
       username: me
       text: |-
-        I am a Senior Lecturer in Transport Analytics at the University of Auckland, the Founder and Director of the [Transport Analytics Research Lab (TARLab)](https://transportanalytics.nz), the Future & Intelligent Transport Systems Lead at the [Transport Research Centre](https://trc.co.nz), and Programme Director for the Master of Civil Engineering.
+        I am the Founder and Director of the [Transport Analytics Research Lab (TARLab)](https://transportanalytics.nz), the Future & Intelligent Transport Systems Lead at the [Transport Research Centre](https://trc.co.nz), and Programme Director for the Master of Civil Engineering at the University of Auckland, New Zealand.
 
-        My research uses data analytics and computer simulation to solve complex urban problems. In data analytics, I adapt and develop machine learning methods to analyse big data about individuals, such as smart card, mobile phone and social media data. In computer simulation, I specialise in data-driven agent-based models and digital twins: simulations of many different agents interacting with each other, which help to explain complex urban systems.
+        My research has two forefronts:
 
-        I have helped to develop and deliver large research projects, such as the ERC Horizon 2020 project [DUST](https://dust.leeds.ac.uk/) in the UK, the NSW Premier's Innovation Initiative in Australia, and the MBIE Endeavour programme on wirelessly powered transport in New Zealand. See my [research projects](/projects/).
+        * Transport resilience: smart infrastructure recovery, human mobilities during natural hazards
+        * Autonomous/Electric vehicles: Application of AI and data analytics on new technologies in transportation, such as for autonomous vehicle routing and charging
+
+        I have led and delivered large research projects, such as the ERC Horizon 2020 project [DUST](https://dust.leeds.ac.uk/) in the UK, the NSW Premier’s Innovation Initiative in Australia, and the MBIE Endeavour programme on Wirelessly Powered Transport in New Zealand. See my [research projects](/projects/).
       phd:
         title: 'PhD opportunities'
         text: 'I am looking for motivated PhD students to work with me on the projects below. If you are interested, please email me with your CV and academic transcripts.'
